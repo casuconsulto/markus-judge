@@ -23,5 +23,6 @@ surfaces are static-first, always.
 ## run
 
 any static file server over this directory, or open `index.html` directly.
-dev deployment goes through the casu deploy driver (registry slug
-`markus-judge`, dev channel only; no prod).
+deployment goes through the casu deploy driver (registry slug
+`markus-judge`): canonical markus-judge.casuconsulto.click (service
+channel, static) and dev markus-judge.dev.casuconsulto.click.
