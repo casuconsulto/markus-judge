@@ -1,8 +1,8 @@
 # markus-judge
 
-blind a/b judging surface for the markus mirror model-preference experiment
-(dec 22, 2026). twelve prompts, two replies each, sides shuffled per pair,
-mapping sealed outside this repo until oz's verdicts are in.
+blind a/b judging surface for the markus mirror model-preference
+experiment. twelve prompts, two replies each, sides shuffled per
+pair, mapping sealed outside this repo until the verdicts are in.
 
 ## use
 
@@ -15,10 +15,10 @@ threshold pre-set: 8+/12 one side is the flip signal, 5-7 inconclusive,
 
 static-first: all twelve pairs are in `index.html` markup, readable with
 no javascript. js only enhances verdict taps, on-device saving, progress,
-and export. lesson (oz, dec 22 2026, "can we just build it properly"):
-js-rendered-only surfaces handed to oz as files are broken by default in
-his ios in-app viewer, which does not run the script — judge/ratify/review
-surfaces are static-first, always.
+and export. the reason is practical: js-rendered-only surfaces handed
+to oz as files are broken by default in his ios in-app viewer, which
+does not run the script — judge/ratify/review surfaces are
+static-first, always.
 
 ## run
 
