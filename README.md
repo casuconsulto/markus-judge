@@ -26,3 +26,11 @@ any static file server over this directory, or open `index.html` directly.
 deployment goes through the casu deploy driver (registry slug
 `markus-judge`): canonical markus-judge.casuconsulto.click (service
 channel, static) and dev markus-judge.dev.casuconsulto.click.
+
+## glossary
+
+| term | meaning |
+|---|---|
+| casuconsulto | the org that owns these projects (and its domain) |
+| canonical | the public production hostname/address |
+| oz | the maintainer |
